@@ -1,5 +1,5 @@
 ## Jabref Test coverage
-Cobertura de teste feita na classe equals, usando o método public static boolean 
+Cobertura de teste feita na classe IntegrityMessage, no método equals. 
 
 ## Tabela múltiplas condições
 | D     | Condição     | Situação pra True     | Situação pra False     |
