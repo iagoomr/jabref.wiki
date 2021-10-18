@@ -37,7 +37,7 @@ class IntegrityMessageTest {
     @Test
     public void testEquals(){
         boolean Retorno = imsg.equals(null);
-        assertEquals(false,Retorno);
+        assertEquals(false, Retorno);
     }
 }
 
