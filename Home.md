@@ -8,9 +8,10 @@ Cobertura de teste feita na classe equals, usando o método public static boolea
 | 46     | o == null     | o != null     | o == null     |
 | 46    | getClass() != o.getClass()     | getClass() != o.getClass()     | getClass() == o.getClass()     |
 
-##Código dos testes realizados:
 
-´´´
+## Código dos testes realizados:
+
+```
 package org.jabref.logic.integrity;
 
 import org.junit.jupiter.api.BeforeEach;
@@ -39,4 +40,5 @@ class IntegrityMessageTest {
         assertEquals(false,Retorno);
     }
 }
-´´´
+
+```
